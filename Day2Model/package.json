@@ -1,0 +1,16 @@
+{
+  "name": "day2",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "types": "module",
+  "main": "index.js",
+
+  "scripts": {
+    "test": "start"
+  },
+  "dependencies": {
+    "mongoose": "^9.4.1"
+  }
+}
